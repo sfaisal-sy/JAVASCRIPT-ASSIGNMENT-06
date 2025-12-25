@@ -1,26 +1,20 @@
 
 
 
+let firstName = prompt('Enter Your First Name');
+let lastName = prompt('Enter Your Last Name');
+
+let fullName = firstName + ' ' + lastName;
+
+let greet = `Good day  ${fullName}`;
+
+console.log(greet);
 
 
-// Online JavaScript Compiler (interpreter) - Run JavaScript Code Instantly
-// Use this powerful online JavaScript editor to write and test code in real-time.
-console.log("Run Javascript code online with WsCube Tech")
+let favoritPhone = prompt('Enter Phohe Model');
+let strLength = favoritPhone.length;
 
-// let firstName = prompt('Enter Your First Name');
-// let lastName = prompt('Enter Your Last Name');
-
-// let fullName = firstName + ' ' + lastName;
-
-// let greet = `Good day  ${fullName}`;
-
-// console.log(greet);
-
-
-// let favoritPhone = prompt('Enter Phohe Model');
-// let strLength = favoritPhone.length;
-
-// console.log(`${favoritPhone} The length of the String is ${strLength}`);
+console.log(`${favoritPhone} The length of the String is ${strLength}`);
 
 let letterIndex = 'Pakistani';
 
@@ -105,7 +99,7 @@ if (!found) {
 //////////////////////////////////////////////////////////////////////////////
 //15
 
-/*
+
 let userPassword = prompt("Enter password");
 
 let hasAlphabets = /[a-zA-Z]/.test(userPassword);
@@ -122,7 +116,7 @@ if (
 } else {
     console.log("NOT ACCEPTED");
 }
-*/
+
 
 // let userPassword = prompt('ENTER PASSWORD');
 
